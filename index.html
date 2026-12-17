@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gamebooks · Interaktívne príbehy</title>
+  <meta name="description" content="Vyber si interaktívny príbeh a rozhodni, ktorou cestou sa vydáš.">
+  <link rel="icon" href="data:,">
+  <style>
+    * { box-sizing: border-box }
+    :root { background: #f5f1e8; color: #241e19; font: 16px/1.5 system-ui, sans-serif }
+    body { margin: 0 auto; width: min(91%, 1200px); padding: clamp(24px, 5vw, 72px) 0 }
+    header { display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem; border-bottom: 1px solid #bdb1a4; padding-bottom: clamp(16px, 2.2vw, 28px) }
+    h1, h2, p { margin: 0 }
+    h1 { display: flex; gap: .32em; align-items: center; font: 500 clamp(36px, 5.2vw, 68px)/1 Georgia, serif; letter-spacing: -.055em }
+    h1 svg { width: .87em; height: .87em; color: #913f25; flex: none }
+    header p { color: #684f41; text-transform: uppercase; letter-spacing: .16em; font-size: .75rem; font-weight: 600 }
+    article { margin-top: clamp(24px, 3.4vw, 48px) }
+    .cover { display: flex; position: relative; isolation: isolate; overflow: hidden;
+      align-items: center; min-height: clamp(450px, 46vw, 600px); padding: clamp(32px, 5.4vw, 76px);
+      background: #130f0e; color: #fff4e3; text-decoration: none; border-radius: 6px }
+    .cover img { position: absolute; z-index: -2; width: 83%; height: 100%; right: -9%; top: 0;
+      object-fit: cover; object-position: center 37% }
+    .cover::before { content: ''; position: absolute; z-index: -1; inset: 0;
+      background: linear-gradient(90deg, #130f0e 0% 26%, #130f0ee6 34%, #130f0e8a 48%, transparent 62%) }
+    .copy { max-width: 46% }
+    .category { display: flex; align-items: center; gap: .9rem; color: #ecc495;
+      font-size: .77rem; font-weight: 650; letter-spacing: .15em; text-transform: uppercase }
+    .category span { width: 2.4rem; height: 1px; background: currentColor }
+    h2 { font: 400 clamp(58px, 7.7vw, 104px)/1.04 Georgia, serif; letter-spacing: -.05em; margin: .2em 0 }
+    .intro { font-size: clamp(16px, 1.45vw, 19px); line-height: 1.55; max-width: 35ch; color: #eee4da }
+    .action { display: inline-flex; gap: 1.5rem; align-items: center; margin-top: 2rem;
+      font-size: 1rem; font-weight: 650; padding: .87rem 1.35rem; background: #f4dbb8;
+      color: #211611; border-radius: 4px }
+    .cover:focus-visible { outline: 3px solid #913f25; outline-offset: 5px }
+    .cover:is(:hover, :focus-visible) .action { background: #fff5e3 }
+    .credits { padding-top: .9rem; color: #574d44; font-size: .91rem }
+    .credits span { font-weight: 600; margin-right: .55rem }
+    @media (max-width: 740px) {
+      header { flex-wrap: wrap; gap: .75rem }
+      header p { font-size: .67rem }
+      .cover { padding: clamp(22px, 6vw, 42px); align-items: flex-end; min-height: 0 }
+      .cover img { width: 100%; height: 62%; right: 0; object-position: center 34% }
+      .cover::before { background: linear-gradient(0deg,#130f0e 0% 39%,#130f0ebd 51%,transparent 68%) }
+      .copy { max-width: 100%; padding-top: clamp(220px, 54vw, 350px) }
+      .category { font-size: .7rem }
+      h2 { font-size: clamp(42px, 13.3vw, 76px) }
+      .intro { max-width: 44ch }
+      .action { margin-top: 1.25rem }
+      .credits { font-size: .82rem }
+    }
+    @media (max-width: 500px) { header { flex-direction: column; align-items: flex-start } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M24 41C18 36 11 35 3 35V11l5 .6M24 41c6-5 13-6 21-6V11l-5 .6"/>
+        <path d="M24 36C19 31 14 29 8 28V5c6 1 11 3 16 8 5-5 10-7 16-8v23c-6 1-11 3-16 8ZM24 13v23"/>
+      </svg>
+      Gamebooks
+    </h1>
+    <p>Interaktívne príbehy</p>
+  </header>
+  <main>
+    <!-- Pre ďalší príbeh skopíruj celý blok article a uprav názov, odkaz, obrázok a texty. -->
+    <article>
+      <a class="cover" href="Obsession/" aria-labelledby="obsession-title obsession-link">
+        <img src="Obsession/obsession.jpg" alt="" width="1920" height="1080" fetchpriority="high">
+        <div class="copy">
+          <p class="category">01 <span></span> Filmový horor</p>
+          <h2 id="obsession-title">Obsession</h2>
+          <p class="intro">Na ďalšiu klapku už možno nezostanú peniaze. Ako rozhodneš o osude filmu v úlohe režiséra, herečky alebo distribútora?</p>
+          <span class="action" id="obsession-link">Otvoriť príbeh
+            <svg width="22" height="18" viewBox="0 0 22 18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path d="M1 9h19m-7-7 7 7-7 7"/>
+            </svg>
+          </span>
+        </div>
+      </a>
+      <p class="credits"><span>Autorky</span> Hýblová · Kotránová · Novohradská</p>
+    </article>
+  </main>
+  <script>
+    if (location.protocol === 'file:') {
+      document.querySelectorAll('a.cover[href$="/"]').forEach(link => link.href += 'index.html');
+    }
+  </script>
+</body>
+</html>
